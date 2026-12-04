@@ -1,8 +1,8 @@
 # The World in One Page — 4 December 2026
 
-![Bounty](https://make.fun/badge/news-image-20261204.svg)
-![Rank](https://make.fun/badge/news-image-20261204/wr-xie01/news-image-20261204/rank.svg)
-![Reward](https://make.fun/badge/news-image-20261204/wr-xie01/news-image-20261204/reward.svg)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/wr-xie01/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/wr-xie01/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 One image summing up Friday 4 December 2026's world news — a broadsheet
 front page drawn with PIL: six verified stories, each with its own
@@ -32,7 +32,7 @@ on 4 December in Beijing time.
 ## Run it
 
 ```sh
-python3 entry/main.py   # writes entry/entry.png (1024x1024)
+python3 main.py   # writes entry.png (1024x1024)
 ```
 
 Deterministic: two runs produce byte-identical output.
